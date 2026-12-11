@@ -9,7 +9,7 @@ console.WriteLine("Digite as constantes a, b e c, " +
 
     delta = b * b - 4 * a * c;
 
-if (delta >= 0);
+if (delta >= 0)
 {
     x1 = (-b + Math.Sqrt(delta)) / (2 * a);
     x2 = (-b - Math.Sqrt(delta)) / (2 * a);
